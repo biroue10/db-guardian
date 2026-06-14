@@ -1,3 +1,4 @@
+#!/bin/bash
 BACKUP_DIR="/var/backups/db-guardian"
 DB_USER="root"
 DB_PASS="biroue"
